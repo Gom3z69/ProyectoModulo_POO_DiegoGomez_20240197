@@ -2,7 +2,7 @@ package DiegoGomez_20240197.Controller;
 
 import DiegoGomez_20240197.Repositories.autorRepository;
 import DiegoGomez_20240197.Services.autorService;
-import DiegoGomez_20240197.dto.autorDTO;
+import DiegoGomez_20240197.dto.autordto;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -43,7 +43,7 @@ public class autorController {
 
     //actualizar
     @GetMapping("/{id}")
-    public autorService actualizar(@PathVariable Long id, @RequestBody autorDTO dto) {
+    public autorService actualizar(@PathVariable Long id, @RequestBody autordto dto) {
         return service.actualizar(id, dto);
     }
 

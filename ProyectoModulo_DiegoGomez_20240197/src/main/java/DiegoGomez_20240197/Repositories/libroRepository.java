@@ -1,4 +1,9 @@
 package DiegoGomez_20240197.Repositories;
 
-public interface libroRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface libroRepository extends JpaRepository<autorRepository, Long> {
+
 }

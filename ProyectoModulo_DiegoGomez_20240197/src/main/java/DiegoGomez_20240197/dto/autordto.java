@@ -9,7 +9,7 @@ import java.util.Date;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class autorDTO {
+public class autordto {
 
     private String nombre;
     private String apellido;
